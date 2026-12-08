@@ -1,0 +1,20 @@
+{
+  "name": "clawd_buddy",
+  "package": "clawd-buddy",
+  "version": "1.0.0",
+  "title": "مكتبة clawd_buddy — مكتبة clawd_buddy للغة APL للغة APL",
+  "description": "مكتبة clawd_buddy للغة APL. كلمات عربية للغة APL تلف حزمة clawd_buddy.",
+  "entry": "clawd_buddy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clawd-buddy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clawd_buddy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clawd_buddy"
+}
